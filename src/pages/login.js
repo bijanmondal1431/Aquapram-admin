@@ -31,7 +31,7 @@ const Login = () => {
 
     var requestOptions = {
       method: "POST",
-      Credential: "include",
+      credentials: "include",
       headers: myHeaders,
       body: raw,
     };

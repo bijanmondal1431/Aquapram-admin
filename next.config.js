@@ -11,9 +11,11 @@ const nextConfig = {
     ],
   },
   env: {
-    API_END_POINT: "https://api.sayanwebwork.site/api/v1",
-    // API_END_POINT: "http://65.0.243.48/api/v1",
-    // API_END_POINT: "http://localhost:3000/api/v1",
+    API_END_POINT:
+      process.env.API_END_POINT ||
+      (process.env.NODE_ENV === "development"
+        ? "http://localhost:8000/api/v1"
+        : "https://api.aquapram.in/api/v1"),
     API_TOKEN: "",
   },
 };
